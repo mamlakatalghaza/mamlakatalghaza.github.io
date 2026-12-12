@@ -438,3 +438,22 @@ a.mmk-chip {
 a.mmk-offer__price {
     text-decoration: none;
 }
+
+
+@font-face {
+    font-family: "MMK Symbols";
+    src: url("assets/fonts/mmk-symbols-regular.woff") format("woff");
+    font-weight: 400;
+    font-display: swap;
+    unicode-range: U+FDFA, U+FD3E, U+FD3F;
+}
+@font-face {
+    font-family: "MMK Symbols";
+    src: url("assets/fonts/mmk-symbols-bold.woff") format("woff");
+    font-weight: 700;
+    font-display: swap;
+    unicode-range: U+FDFA, U+FD3E, U+FD3F;
+}
+:root {
+    --file-font-scripts: "MMK Symbols", "Noto Sans Hebrew", "Noto Sans Arabic", "Noto Naskh Arabic", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Color Emoji";
+}
